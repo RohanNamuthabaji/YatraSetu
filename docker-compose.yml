@@ -1,0 +1,24 @@
+# PostgreSQL 16 + PostGIS for local development.
+#   docker compose up -d
+# Matches DATABASE_URL in .env.example (user/password: postgres/postgres).
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: yatrasetu-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: yatrasetu
+    ports:
+      - "5432:5432"
+    volumes:
+      - yatrasetu_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d yatrasetu"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  yatrasetu_pg:

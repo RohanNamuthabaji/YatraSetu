@@ -1,0 +1,585 @@
+
+{
+  "states": [
+    {
+      "name": "Andhra Pradesh",
+      "slug": "andhra-pradesh",
+      "code": "AP",
+      "kind": "STATE",
+      "region": "South",
+      "description": "A southern Indian state with important pilgrimage destinations including Tirupati and Vijayawada."
+    },
+    {
+      "name": "Arunachal Pradesh",
+      "slug": "arunachal-pradesh",
+      "code": "AR",
+      "kind": "STATE",
+      "region": "Northeast",
+      "description": "A northeastern Himalayan state with Buddhist monasteries and diverse indigenous spiritual traditions."
+    },
+    {
+      "name": "Assam",
+      "slug": "assam",
+      "code": "AS",
+      "kind": "STATE",
+      "region": "Northeast",
+      "description": "Home to Kamakhya Temple in Guwahati and important Hindu and indigenous spiritual traditions."
+    },
+    {
+      "name": "Bihar",
+      "slug": "bihar",
+      "code": "BR",
+      "kind": "STATE",
+      "region": "East",
+      "description": "An important Buddhist, Jain and Hindu pilgrimage region, including Bodh Gaya."
+    },
+    {
+      "name": "Chhattisgarh",
+      "slug": "chhattisgarh",
+      "code": "CG",
+      "kind": "STATE",
+      "region": "Central",
+      "description": "A central Indian state with historic temples and indigenous cultural traditions."
+    },
+    {
+      "name": "Goa",
+      "slug": "goa",
+      "code": "GA",
+      "kind": "STATE",
+      "region": "West",
+      "description": "A western coastal state with Hindu temples, churches and historic religious heritage."
+    },
+    {
+      "name": "Gujarat",
+      "slug": "gujarat",
+      "code": "GJ",
+      "kind": "STATE",
+      "region": "West",
+      "description": "A major pilgrimage region with Somnath, Dwarka and Jain heritage sites."
+    },
+    {
+      "name": "Haryana",
+      "slug": "haryana",
+      "code": "HR",
+      "kind": "STATE",
+      "region": "North",
+      "description": "A northern Indian state associated with Kurukshetra and important Hindu pilgrimage traditions."
+    },
+    {
+      "name": "Himachal Pradesh",
+      "slug": "himachal-pradesh",
+      "code": "HP",
+      "kind": "STATE",
+      "region": "North",
+      "description": "A Himalayan state known for hill temples, monasteries and mountain pilgrimage routes."
+    },
+    {
+      "name": "Jharkhand",
+      "slug": "jharkhand",
+      "code": "JH",
+      "kind": "STATE",
+      "region": "East",
+      "description": "An eastern Indian state with important Hindu shrines and indigenous spiritual heritage."
+    },
+    {
+      "name": "Karnataka",
+      "slug": "karnataka",
+      "code": "KA",
+      "kind": "STATE",
+      "region": "South",
+      "description": "Home to historic temple complexes, Hampi and important pilgrimage destinations."
+    },
+    {
+      "name": "Kerala",
+      "slug": "kerala",
+      "code": "KL",
+      "kind": "STATE",
+      "region": "South",
+      "description": "Known for distinctive Kerala temple architecture and longstanding pilgrimage traditions."
+    },
+    {
+      "name": "Madhya Pradesh",
+      "slug": "madhya-pradesh",
+      "code": "MP",
+      "kind": "STATE",
+      "region": "Central",
+      "description": "Home to Mahakaleshwar in Ujjain and numerous historic religious sites."
+    },
+    {
+      "name": "Maharashtra",
+      "slug": "maharashtra",
+      "code": "MH",
+      "kind": "STATE",
+      "region": "West",
+      "description": "A major pilgrimage region with Shirdi, Siddhivinayak and several Jyotirlinga shrines."
+    },
+    {
+      "name": "Manipur",
+      "slug": "manipur",
+      "code": "MN",
+      "kind": "STATE",
+      "region": "Northeast",
+      "description": "A northeastern state with distinctive Vaishnavite and indigenous religious traditions."
+    },
+    {
+      "name": "Meghalaya",
+      "slug": "meghalaya",
+      "code": "ML",
+      "kind": "STATE",
+      "region": "Northeast",
+      "description": "A northeastern hill state with diverse indigenous cultural and spiritual heritage."
+    },
+    {
+      "name": "Mizoram",
+      "slug": "mizoram",
+      "code": "MZ",
+      "kind": "STATE",
+      "region": "Northeast",
+      "description": "A northeastern state with a distinctive cultural and Christian heritage."
+    },
+    {
+      "name": "Nagaland",
+      "slug": "nagaland",
+      "code": "NL",
+      "kind": "STATE",
+      "region": "Northeast",
+      "description": "A northeastern hill state with diverse tribal cultures and Christian heritage."
+    },
+    {
+      "name": "Odisha",
+      "slug": "odisha",
+      "code": "OD",
+      "kind": "STATE",
+      "region": "East",
+      "description": "Home to Puri Jagannath Temple and the historic Sun Temple at Konark."
+    },
+    {
+      "name": "Punjab",
+      "slug": "punjab",
+      "code": "PB",
+      "kind": "STATE",
+      "region": "North",
+      "description": "A northern state with important Sikh pilgrimage destinations and historic religious sites."
+    },
+    {
+      "name": "Rajasthan",
+      "slug": "rajasthan",
+      "code": "RJ",
+      "kind": "STATE",
+      "region": "North",
+      "description": "Known for historic Hindu and Jain temples, pilgrimage towns and architectural heritage."
+    },
+    {
+      "name": "Sikkim",
+      "slug": "sikkim",
+      "code": "SK",
+      "kind": "STATE",
+      "region": "Northeast",
+      "description": "A Himalayan state known for Buddhist monasteries and mountain spiritual destinations."
+    },
+    {
+      "name": "Tamil Nadu",
+      "slug": "tamil-nadu",
+      "code": "TN",
+      "kind": "STATE",
+      "region": "South",
+      "description": "A major centre of Dravidian temple architecture and living Hindu temple traditions."
+    },
+    {
+      "name": "Telangana",
+      "slug": "telangana",
+      "code": "TG",
+      "kind": "STATE",
+      "region": "South",
+      "description": "A southern Indian state with important temples, including Yadadri and Bhadrachalam."
+    },
+    {
+      "name": "Tripura",
+      "slug": "tripura",
+      "code": "TR",
+      "kind": "STATE",
+      "region": "Northeast",
+      "description": "A northeastern state with historic temples and distinctive regional cultural heritage."
+    },
+    {
+      "name": "Uttar Pradesh",
+      "slug": "uttar-pradesh",
+      "code": "UP",
+      "kind": "STATE",
+      "region": "North",
+      "description": "Home to Varanasi, Ayodhya, Mathura and several major Hindu pilgrimage destinations."
+    },
+    {
+      "name": "Uttarakhand",
+      "slug": "uttarakhand",
+      "code": "UK",
+      "kind": "STATE",
+      "region": "North",
+      "description": "A Himalayan pilgrimage region containing the Char Dham destinations."
+    },
+    {
+      "name": "West Bengal",
+      "slug": "west-bengal",
+      "code": "WB",
+      "kind": "STATE",
+      "region": "East",
+      "description": "Known for Kali temples, Shakti Peethas and diverse religious heritage."
+    },
+    {
+      "name": "Andaman and Nicobar Islands",
+      "slug": "andaman-and-nicobar-islands",
+      "code": "AN",
+      "kind": "UT",
+      "region": "Islands",
+      "description": "An island union territory with diverse communities and religious traditions."
+    },
+    {
+      "name": "Chandigarh",
+      "slug": "chandigarh",
+      "code": "CH",
+      "kind": "UT",
+      "region": "North",
+      "description": "A union territory with religious sites serving its diverse population."
+    },
+    {
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+      "code": "DH",
+      "kind": "UT",
+      "region": "West",
+      "description": "A western coastal and inland union territory with varied cultural and religious heritage."
+    },
+    {
+      "name": "Delhi",
+      "slug": "delhi",
+      "code": "DL",
+      "kind": "UT",
+      "region": "North",
+      "description": "India's national capital territory, with major temples, gurudwaras, mosques and historic religious sites."
+    },
+    {
+      "name": "Jammu and Kashmir",
+      "slug": "jammu-and-kashmir",
+      "code": "JK",
+      "kind": "UT",
+      "region": "North",
+      "description": "A Himalayan union territory with important Hindu, Buddhist, Muslim and Sikh heritage sites."
+    },
+    {
+      "name": "Ladakh",
+      "slug": "ladakh",
+      "code": "LA",
+      "kind": "UT",
+      "region": "North",
+      "description": "A Himalayan union territory known for Buddhist monasteries and mountain pilgrimage destinations."
+    },
+    {
+      "name": "Lakshadweep",
+      "slug": "lakshadweep",
+      "code": "LD",
+      "kind": "UT",
+      "region": "Islands",
+      "description": "An island union territory with distinctive coastal and Islamic cultural heritage."
+    },
+    {
+      "name": "Puducherry",
+      "slug": "puducherry",
+      "code": "PY",
+      "kind": "UT",
+      "region": "South",
+      "description": "A coastal union territory with historic Hindu temples, churches and French colonial heritage."
+    }
+  ],
+  "cities": [
+    {
+      "state": "andhra-pradesh",
+      "name": "Tirupati",
+      "slug": "tirupati",
+      "lat": 13.6288,
+      "lng": 79.4192,
+      "description": "Gateway town at the foot of the Tirumala hills.",
+      "food": "South Indian vegetarian meals, idli, dosa, pongal; the Tirupati laddu is the famous temple prasadam.",
+      "transport": "Tirupati railway station and Tirupati airport (Renigunta). Buses and taxis run up the ghat road to Tirumala; footpaths (Alipiri, Srivari Mettu) are also used by pilgrims."
+    },
+    {
+      "state": "andhra-pradesh",
+      "name": "Vijayawada",
+      "slug": "vijayawada",
+      "lat": 16.5062,
+      "lng": 80.6480,
+      "description": "Commercial city on the Krishna river.",
+      "food": "Andhra meals are often spicy — ask for less spice. Pesarattu (green gram dosa) is popular.",
+      "transport": "Vijayawada Junction is a major rail hub; airport at Gannavaram."
+    },
+    {
+      "state": "tamil-nadu",
+      "name": "Madurai",
+      "slug": "madurai",
+      "lat": 9.9252,
+      "lng": 78.1198,
+      "description": "One of the oldest continuously inhabited cities in India, built around the Meenakshi temple.",
+      "food": "Idli and chutneys, jigarthanda (a cold milk dessert drink), filter coffee.",
+      "transport": "Madurai Junction railway station and Madurai airport; autos and city buses around the temple."
+    },
+    {
+      "state": "tamil-nadu",
+      "name": "Thanjavur",
+      "slug": "thanjavur",
+      "lat": 10.7870,
+      "lng": 79.1378,
+      "description": "Former Chola capital and centre of Carnatic music and Thanjavur painting.",
+      "food": "Traditional Tamil vegetarian meals on banana leaf; filter coffee.",
+      "transport": "Thanjavur Junction railway station; nearest major airport is Tiruchirappalli."
+    },
+    {
+      "state": "tamil-nadu",
+      "name": "Rameswaram",
+      "slug": "rameswaram",
+      "lat": 9.2876,
+      "lng": 79.3129,
+      "description": "Island town connected to the mainland by the Pamban bridges; a Char Dham site.",
+      "food": "Simple South Indian vegetarian fare near the temple.",
+      "transport": "Rameswaram railway station; nearest airport Madurai (~170 km by road, estimate)."
+    },
+    {
+      "state": "tamil-nadu",
+      "name": "Tiruchirappalli",
+      "slug": "tiruchirappalli",
+      "lat": 10.7905,
+      "lng": 78.7047,
+      "description": "Trichy, with the Srirangam temple island and the Rockfort.",
+      "food": "Tamil vegetarian meals, tiffin items, filter coffee.",
+      "transport": "Tiruchirappalli Junction and Tiruchirappalli airport."
+    },
+    {
+      "state": "kerala",
+      "name": "Thiruvananthapuram",
+      "slug": "thiruvananthapuram",
+      "lat": 8.5241,
+      "lng": 76.9366,
+      "description": "Kerala's capital city, around the Padmanabhaswamy temple fort area.",
+      "food": "Kerala sadya (vegetarian feast on banana leaf), appam, puttu; coconut is widely used.",
+      "transport": "Thiruvananthapuram Central station and international airport."
+    },
+    {
+      "state": "kerala",
+      "name": "Guruvayur",
+      "slug": "guruvayur",
+      "lat": 10.5943,
+      "lng": 76.0411,
+      "description": "Temple town in Thrissur district.",
+      "food": "Kerala vegetarian meals; payasam is a common temple offering.",
+      "transport": "Guruvayur railway station; nearest major junction Thrissur; nearest airport Kochi."
+    },
+    {
+      "state": "kerala",
+      "name": "Pathanamthitta",
+      "slug": "pathanamthitta",
+      "lat": 9.2648,
+      "lng": 76.7870,
+      "description": "District containing Sabarimala; Pamba is the base for the trek.",
+      "food": "Simple vegetarian food along the pilgrim route during the season.",
+      "transport": "Nearest railheads are Chengannur and Kottayam; KSRTC buses run to Pamba during the season."
+    },
+    {
+      "state": "karnataka",
+      "name": "Mysuru",
+      "slug": "mysuru",
+      "lat": 12.2958,
+      "lng": 76.6394,
+      "description": "Royal city famous for its palace and Dasara celebrations.",
+      "food": "Mysore pak, masala dosa, bisi bele bath.",
+      "transport": "Mysuru Junction railway station; nearest major airport Bengaluru."
+    },
+    {
+      "state": "karnataka",
+      "name": "Hampi",
+      "slug": "hampi",
+      "lat": 15.3350,
+      "lng": 76.4600,
+      "description": "UNESCO World Heritage site of the Vijayanagara empire's capital.",
+      "food": "Cafés and simple South Indian meals near Hampi Bazaar.",
+      "transport": "Nearest railway station Hosapete (~13 km, estimate); autos and bicycles within the site."
+    },
+    {
+      "state": "uttar-pradesh",
+      "name": "Varanasi",
+      "slug": "varanasi",
+      "lat": 25.3176,
+      "lng": 82.9739,
+      "description": "Kashi, one of the oldest living cities in the world, on the Ganga.",
+      "food": "Kachori-sabzi breakfast, lassi, malaiyo (winter), Banarasi paan.",
+      "transport": "Varanasi Junction (Varanasi Cantt) and Lal Bahadur Shastri airport; lanes near the ghats are narrow — walk or use e-rickshaws."
+    },
+    {
+      "state": "uttar-pradesh",
+      "name": "Ayodhya",
+      "slug": "ayodhya",
+      "lat": 26.7922,
+      "lng": 82.1998,
+      "description": "Sacred city on the Sarayu river, associated with Lord Rama.",
+      "food": "North Indian vegetarian thalis, puri-sabzi, sweets.",
+      "transport": "Ayodhya Dham Junction railway station and Ayodhya airport."
+    },
+    {
+      "state": "uttarakhand",
+      "name": "Kedarnath",
+      "slug": "kedarnath",
+      "lat": 30.7346,
+      "lng": 79.0669,
+      "description": "High-altitude shrine town reached by trek from Gaurikund; open seasonally.",
+      "food": "Basic vegetarian food at the trek route and base camps.",
+      "transport": "Road to Gaurikund/Sonprayag, then trek (approx. 16–18 km, estimate) or pony/palki; helicopter services operate seasonally — book only via official portals."
+    },
+    {
+      "state": "uttarakhand",
+      "name": "Badrinath",
+      "slug": "badrinath",
+      "lat": 30.7433,
+      "lng": 79.4938,
+      "description": "Himalayan shrine town on the Alaknanda; open seasonally.",
+      "food": "Simple vegetarian food; carry warm clothing.",
+      "transport": "Road from Rishikesh via Joshimath; roads can close due to landslides — check conditions."
+    },
+    {
+      "state": "jammu-and-kashmir",
+      "name": "Katra",
+      "slug": "katra",
+      "lat": 32.9916,
+      "lng": 74.9318,
+      "description": "Base town for the Vaishno Devi yatra.",
+      "food": "North Indian vegetarian food; rajma-chawal is a local favourite.",
+      "transport": "Shri Mata Vaishno Devi Katra railway station; nearest airport Jammu."
+    },
+    {
+      "state": "gujarat",
+      "name": "Prabhas Patan (Somnath)",
+      "slug": "somnath",
+      "lat": 20.9070,
+      "lng": 70.3679,
+      "description": "Coastal town at Veraval, home to the Somnath Jyotirlinga.",
+      "food": "Gujarati thali, khichdi, sweets — usually vegetarian and mildly sweet.",
+      "transport": "Veraval and Somnath railway stations; nearest airports Diu and Rajkot."
+    },
+    {
+      "state": "gujarat",
+      "name": "Dwarka",
+      "slug": "dwarka",
+      "lat": 22.2394,
+      "lng": 68.9678,
+      "description": "Ancient city associated with Lord Krishna, on the Gomti river mouth.",
+      "food": "Gujarati vegetarian thali.",
+      "transport": "Dwarka railway station; nearest airports Jamnagar and Porbandar."
+    },
+    {
+      "state": "maharashtra",
+      "name": "Mumbai",
+      "slug": "mumbai",
+      "lat": 19.0760,
+      "lng": 72.8777,
+      "description": "India's financial capital.",
+      "food": "Vada pav, pav bhaji, Maharashtrian thali.",
+      "transport": "Suburban trains, metro, taxis and app cabs."
+    },
+    {
+      "state": "maharashtra",
+      "name": "Shirdi",
+      "slug": "shirdi",
+      "lat": 19.7645,
+      "lng": 74.4762,
+      "description": "Town of Sai Baba's samadhi shrine in Ahmednagar district.",
+      "food": "Maharashtrian vegetarian meals; the Sai Sansthan runs a large prasadalaya.",
+      "transport": "Sainagar Shirdi railway station and Shirdi airport."
+    },
+    {
+      "state": "madhya-pradesh",
+      "name": "Ujjain",
+      "slug": "ujjain",
+      "lat": 23.1765,
+      "lng": 75.7885,
+      "description": "Ancient city on the Shipra river, one of the four Kumbh Mela locations.",
+      "food": "Poha-jalebi breakfast, dal bafla.",
+      "transport": "Ujjain Junction; nearest airport Indore (~55 km, estimate)."
+    },
+    {
+      "state": "odisha",
+      "name": "Puri",
+      "slug": "puri",
+      "lat": 19.8135,
+      "lng": 85.8312,
+      "description": "Coastal temple city; one of the Char Dham.",
+      "food": "Mahaprasad (Abadha) of the Jagannath temple; Odia sweets like khaja and rasagola.",
+      "transport": "Puri railway station; nearest airport Bhubaneswar (~60 km, estimate)."
+    },
+    {
+      "state": "odisha",
+      "name": "Konark",
+      "slug": "konark",
+      "lat": 19.8876,
+      "lng": 86.0945,
+      "description": "Village on the coast known for the 13th-century Sun Temple.",
+      "food": "Seafood and Odia vegetarian dishes along the marine drive.",
+      "transport": "Road from Puri (~35 km, estimate) or Bhubaneswar."
+    },
+    {
+      "state": "west-bengal",
+      "name": "Kolkata",
+      "slug": "kolkata",
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "description": "Cultural capital of eastern India on the Hooghly river.",
+      "food": "Bengali sweets (rosogolla, sandesh), luchi-alur dom; much Bengali food is non-vegetarian — ask.",
+      "transport": "Metro, suburban rail, yellow taxis, app cabs; ferries on the Hooghly."
+    },
+    {
+      "state": "assam",
+      "name": "Guwahati",
+      "slug": "guwahati",
+      "lat": 26.1445,
+      "lng": 91.7362,
+      "description": "Gateway to Northeast India on the Brahmaputra.",
+      "food": "Assamese thali; ask for vegetarian options.",
+      "transport": "Guwahati railway station and Lokpriya Gopinath Bordoloi International Airport."
+    },
+    {
+      "state": "delhi",
+      "name": "New Delhi",
+      "slug": "new-delhi",
+      "lat": 28.6139,
+      "lng": 77.2090,
+      "description": "National capital territory.",
+      "food": "Chole bhature, parathas, chaat — choose busy, clean stalls.",
+      "transport": "Delhi Metro covers most temples; app cabs and autos widely available."
+    },
+    {
+      "state": "rajasthan",
+      "name": "Mount Abu",
+      "slug": "mount-abu",
+      "lat": 24.5926,
+      "lng": 72.7156,
+      "description": "Rajasthan's only hill station, in the Aravalli range.",
+      "food": "Rajasthani and Gujarati vegetarian thalis.",
+      "transport": "Nearest railway station Abu Road (~28 km, estimate)."
+    },
+    {
+      "state": "rajasthan",
+      "name": "Pushkar",
+      "slug": "pushkar",
+      "lat": 26.4897,
+      "lng": 74.5511,
+      "description": "Lake town with ghats and temples; strictly vegetarian and alcohol-free by local custom.",
+      "food": "Malpua, vegetarian cafés around the lake.",
+      "transport": "Nearest major railway station Ajmer (~15 km, estimate)."
+    },
+    {
+      "state": "bihar",
+      "name": "Bodh Gaya",
+      "slug": "bodh-gaya",
+      "lat": 24.6961,
+      "lng": 84.9869,
+      "description": "Buddhist pilgrimage centre with monasteries from many countries.",
+      "food": "Indian, Tibetan and international vegetarian options.",
+      "transport": "Gaya Junction railway station and Gaya airport."
+    }
+  ]
+}

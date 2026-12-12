@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/uploads-test/
+*.log
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+*.tsbuildinfo
+frontend_backup_11Dec/

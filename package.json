@@ -1,0 +1,29 @@
+{
+  "name": "yatrasetu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YatraSetu \u2014 AI-powered pilgrimage and temple travel companion for India",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c yellow,cyan \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w backend && npm run build -w frontend",
+    "start": "npm run start -w backend",
+    "db:migrate": "npm run db:migrate -w backend",
+    "db:seed": "npm run db:seed -w backend",
+    "db:reset": "npm run db:reset -w backend",
+    "db:setup": "npm run db:migrate -w backend && npm run db:seed -w backend",
+    "test": "npm run test -w backend",
+    "typecheck": "npm run typecheck -w backend && npm run typecheck -w frontend",
+    "setup": "npm install && npm run db:setup",
+    "preview": "npm run build -w frontend && npm run preview -w frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
